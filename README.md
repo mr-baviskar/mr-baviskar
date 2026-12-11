@@ -1,86 +1,108 @@
 # Yash Baviskar
 
-### Cloud and DevOps Engineer | AWS | Terraform | Kubernetes | CI/CD
+**Cloud and DevOps Engineer | AWS | Terraform | Kubernetes | CI/CD**
 
-Cloud and DevOps Engineer with hands-on experience building production-grade infrastructure on AWS using Terraform, Docker, Kubernetes, and GitHub Actions. Focused on infrastructure automation, container orchestration, observability, and CI/CD pipelines.
+Cloud and DevOps Engineer with hands-on experience designing and deploying production-grade infrastructure on AWS using Terraform, Docker, Kubernetes, and GitHub Actions. My work centers on infrastructure automation, container orchestration, observability, and reliable CI/CD delivery.
 
-**Location:** Jalgaon, Maharashtra, India
-**Target Roles:** Cloud Engineer, DevOps Engineer, Site Reliability Engineer
-
----
-
-## Projects
-
-### [3-tier-app](https://github.com/yashbaviskar15/3-tier-app) - AWS Three-Tier Web Application Infrastructure
-
-Production-grade AWS three-tier architecture provisioned with 11 reusable Terraform modules. Implements a fully segmented VPC (public, private-app, isolated private-data subnets across 3 AZs), internet-facing ALB with HTTPS termination, Auto Scaling Group with target tracking policies, RDS MySQL Multi-AZ with KMS encryption and Secrets Manager, CloudFront CDN with Origin Access Control, and CloudWatch observability. Includes CI/CD via GitHub Actions with Checkov security scanning. Deploys across dev, staging, and production environments with separate state files and configs.
-
-**Live Demo:** [AWS Three-Tier Web Application Infrastructure](https://three-tier-app.vercel.app)
-
-`AWS` `Terraform` `VPC` `ALB` `Auto Scaling` `RDS Multi-AZ` `CloudFront` `CloudWatch` `IAM` `Secrets Manager` `GitHub Actions` `Node.js` `React` `Docker`
+- **Location:** Jalgaon, Maharashtra, India
+- **Target Roles:** Cloud Engineer, DevOps Engineer, Site Reliability Engineer
 
 ---
 
-### [cicd-pipeline](https://github.com/yashbaviskar15/cicd-pipeline) - Production CI/CD Pipeline and Cloud Infrastructure
+## Core Focus Areas
 
-End-to-end CI/CD pipeline using GitHub Actions for automated build, test, containerization, and deployment. Application is containerized with Docker, images pushed to Amazon ECR, and deployed to a Kubernetes cluster with rolling update strategy for zero-downtime releases. Infrastructure provisioned on AWS with Terraform.
-
-**Live Demo:** [Production CI/CD Pipeline and Cloud Infrastructure](https://cicd-pipeline-frontend.vercel.app/)
-
-`GitHub Actions` `Docker` `Kubernetes` `Amazon ECR` `AWS` `Terraform` `Rolling Updates`
-
----
-
-### [cloud-monitoring](https://github.com/yashbaviskar15/cloud-monitoring) - Cloud Monitoring and Observability Stack
-
-Full observability stack for containerized services using Prometheus for metrics collection, Grafana for dashboards and visualization, and Alertmanager for alerting and notification routing. Infrastructure provisioned with Terraform and services deployed via Docker Compose.
-
-**Live Demo:** [Cloud Monitoring and Observability Stack](https://dev-cloud-monitoring.vercel.app/)
-
-`Terraform` `Prometheus` `Grafana` `Alertmanager` `Docker` `Docker Compose` `AWS`
+- **Infrastructure as Code:** Modular, reusable Terraform with remote state and multi-environment deployments
+- **Cloud Architecture:** Secure, highly available, and scalable systems on AWS
+- **CI/CD Automation:** Automated build, test, security scanning, containerization, and deployment pipelines
+- **Container Orchestration:** Docker and Kubernetes workloads with zero-downtime release strategies
+- **Observability:** Metrics, dashboards, and alerting for containerized and cloud-native services
 
 ---
 
-### [aravanta-cloudos (acos)](https://github.com/yashbaviskar15/acos) - Self-Service Cloud Provisioning Platform 
+## Featured Projects
 
-Self-service cloud infrastructure provisioning platform with a FastAPI backend, PostgreSQL database, and web dashboard. Allows users to request and manage cloud resources through a unified API with approval workflows, RBAC, and audit logging.
+### [3-tier-app](https://github.com/mr-baviskar/3-tier-app) | AWS Three-Tier Web Application Infrastructure
 
-**Live Demo:** [Self-Service Cloud Provisioning Platform](https://arv-frontend.vercel.app/)
+Production-grade AWS three-tier architecture provisioned with 11 reusable Terraform modules.
 
-`Python` `FastAPI` `PostgreSQL` `Docker` `Terraform` `REST API`
+- Fully segmented VPC with public, private-application, and isolated private-data subnets across 3 Availability Zones
+- Internet-facing Application Load Balancer with HTTPS termination
+- Auto Scaling Group with target tracking policies
+- RDS MySQL Multi-AZ with KMS encryption and credentials managed in Secrets Manager
+- CloudFront CDN with Origin Access Control and CloudWatch observability
+- CI/CD with GitHub Actions and Checkov security scanning
+- Separate dev, staging, and production environments with isolated state files and configurations
+
+**Live Demo:** [three-tier-app.vercel.app](https://three-tier-app.vercel.app)
+
+**Stack:** AWS, Terraform, VPC, ALB, Auto Scaling, RDS Multi-AZ, CloudFront, CloudWatch, IAM, Secrets Manager, GitHub Actions, Node.js, React, Docker
+
+---
+
+### [cicd-pipeline](https://github.com/mr-baviskar/cicd-pipeline) | Production CI/CD Pipeline and Cloud Infrastructure
+
+End-to-end CI/CD pipeline that automates build, test, containerization, and deployment.
+
+- GitHub Actions workflows for continuous integration and delivery
+- Docker images built and pushed to Amazon ECR
+- Deployment to a Kubernetes cluster using a rolling update strategy for zero-downtime releases
+- AWS infrastructure provisioned with Terraform
+
+**Live Demo:** [cicd-pipeline-frontend.vercel.app](https://cicd-pipeline-frontend.vercel.app/)
+
+**Stack:** GitHub Actions, Docker, Kubernetes, Amazon ECR, AWS, Terraform
+
+---
+
+### [cloud-monitoring](https://github.com/mr-baviskar/cloud-monitoring) | Cloud Monitoring and Observability Stack
+
+Full observability stack for containerized services.
+
+- Prometheus for metrics collection
+- Grafana for dashboards and visualization
+- Alertmanager for alerting and notification routing
+- Infrastructure provisioned with Terraform and services deployed via Docker Compose
+
+**Live Demo:** [dev-cloud-monitoring.vercel.app](https://dev-cloud-monitoring.vercel.app/)
+
+**Stack:** Terraform, Prometheus, Grafana, Alertmanager, Docker, Docker Compose, AWS
+
+---
+
+### [aravanta-cloudos (acos)](https://github.com/mr-baviskar/acos) | Self-Service Cloud Provisioning Platform
+
+Self-service platform for requesting and managing cloud resources through a unified API.
+
+- FastAPI backend with PostgreSQL and a web dashboard
+- Approval workflows, role-based access control (RBAC), and audit logging
+- Containerized with Docker and integrated with Terraform for provisioning
+
+**Live Demo:** [arv-frontend.vercel.app](https://arv-frontend.vercel.app/)
+
+**Stack:** Python, FastAPI, PostgreSQL, Docker, Terraform, REST API
 
 ---
 
 ## Technical Skills
 
-**Cloud Platforms**
-- AWS: EC2, S3, IAM, VPC, RDS, ALB, Auto Scaling, ECR, ECS, CloudFront, Route 53, CloudWatch, Secrets Manager, ACM, SNS
-
-**Infrastructure as Code**
-- Terraform (modular architecture, remote state with S3/DynamoDB, multi-environment deployments)
-
-**Containers and Orchestration**
-- Docker, Kubernetes, Minikube, k3s, Docker Compose, Amazon ECR
-
-**CI/CD and Automation**
-- GitHub Actions, AWS CodePipeline, Checkov (security scanning)
-
-**Monitoring and Observability**
-- Prometheus, Grafana, Alertmanager, CloudWatch Dashboards and Alarms
-
-**Languages and Scripting**
-- Python, Bash, JavaScript (Node.js, React), HCL (Terraform)
-
-**Operating Systems and Tools**
-- Linux (Ubuntu, Amazon Linux), Nginx, Git
+| Category | Technologies |
+| --- | --- |
+| **Cloud Platforms** | AWS: EC2, S3, IAM, VPC, RDS, ALB, Auto Scaling, ECR, ECS, CloudFront, Route 53, CloudWatch, Secrets Manager, ACM, SNS |
+| **Infrastructure as Code** | Terraform (modular architecture, remote state with S3 and DynamoDB, multi-environment deployments) |
+| **Containers and Orchestration** | Docker, Kubernetes, Minikube, k3s, Docker Compose, Amazon ECR |
+| **CI/CD and Automation** | GitHub Actions, AWS CodePipeline, Checkov |
+| **Monitoring and Observability** | Prometheus, Grafana, Alertmanager, CloudWatch Dashboards and Alarms |
+| **Languages and Scripting** | Python, Bash, JavaScript (Node.js, React), HCL |
+| **Operating Systems and Tools** | Linux (Ubuntu, Amazon Linux), Nginx, Git |
 
 ---
 
 ## Connect
 
-- [LinkedIn](https://linkedin.com/in/yashbaviskar15)
-- [Portfolio](https://yashbaviskar.me)
-- [GitHub](https://github.com/yashbaviskar15)
-- [Instagram](https://instagram.com/mryash.__)
-- [X (Twitter)](https://x.com/yashbaviskar215)
+- **LinkedIn:** [linkedin.com/in/baviskar-yash](https://www.linkedin.com/in/baviskar-yash)
+- **GitHub:** [github.com/mr-baviskar](https://github.com/mr-baviskar)
+- **Portfolio:** [yashbaviskar.me](https://yashbaviskar.me)
+- **Medium:** [medium.com/@baviskar-yash](https://medium.com/@baviskar-yash)
+- **Email:** [yashbaviskar0215@gmail.com](mailto:yashbaviskar0215@gmail.com)
 
+I am open to Cloud Engineer, DevOps Engineer, and Site Reliability Engineer opportunities. Feel free to reach out through LinkedIn or email.
