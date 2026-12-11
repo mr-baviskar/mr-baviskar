@@ -1,8 +1,8 @@
 # Yash Baviskar
 
-**DevOps and Cloud Engineer | AWS | Terraform | Kubernetes | CI/CD**
+**DevOps Engineer | AWS | Terraform | Kubernetes | CI/CD**
 
-I build cloud infrastructure and CI/CD pipelines on AWS using Terraform, Docker, Kubernetes, and GitHub Actions. Currently looking for entry-level DevOps, Cloud Engineer, and SRE roles.
+I build cloud infrastructure and CI/CD pipelines on AWS using Terraform, Docker, Kubernetes, and GitHub Actions. Currently looking for entry-level DevOps Engineer.
 
 Jalgaon, Maharashtra, India
 
@@ -16,7 +16,7 @@ Jalgaon, Maharashtra, India
 
 **[cloud-monitoring](https://github.com/mr-baviskar/cloud-monitoring)** - Monitoring stack with Prometheus, Grafana, and Alertmanager, deployed with Terraform and Docker Compose. [Live Demo](https://dev-cloud-monitoring.vercel.app/)
 
-**[aravanta-cloudos](https://github.com/mr-baviskar/acos)** - Self-service cloud provisioning platform with FastAPI, PostgreSQL, RBAC, approval workflows, and audit logging. [Live Demo](https://arv-frontend.vercel.app/)
+**[aravanta-cloudos](https://github.com/mr-baviskar/acos)** - Self-service cloud provisioning platform with FastAPI, PostgreSQL, RBAC, approval workflows, and audit logging. [Live Demo](https://aravantacloud.aravanta.tech/)
 
 ---
 
