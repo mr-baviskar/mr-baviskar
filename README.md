@@ -1,11 +1,12 @@
 # Yash Baviskar
 
-**Cloud and DevOps Engineer | AWS | Terraform | Kubernetes | CI/CD**
+**DevOps and Cloud Engineer | AWS | Terraform | Kubernetes | CI/CD**
 
-Cloud and DevOps Engineer with hands-on experience designing and deploying production-grade infrastructure on AWS using Terraform, Docker, Kubernetes, and GitHub Actions. My work centers on infrastructure automation, container orchestration, observability, and reliable CI/CD delivery.
+DevOps and Cloud Engineer focused on building reliable infrastructure and automating how applications are delivered and operated. I design and deploy production-style environments on AWS using Terraform, Docker, Kubernetes, and GitHub Actions, with monitoring and security built in from the start.
 
 - **Location:** Jalgaon, Maharashtra, India
-- **Target Roles:** Cloud Engineer, DevOps Engineer, Site Reliability Engineer
+- **Target Roles:** DevOps Engineer, Cloud Engineer, Site Reliability Engineer (entry-level)
+- **Status:** Open to full-time opportunities
 
 ---
 
@@ -16,6 +17,7 @@ Cloud and DevOps Engineer with hands-on experience designing and deploying produ
 - **CI/CD Automation:** Automated build, test, security scanning, containerization, and deployment pipelines
 - **Container Orchestration:** Docker and Kubernetes workloads with zero-downtime release strategies
 - **Observability:** Metrics, dashboards, and alerting for containerized and cloud-native services
+- **Automation:** Bash and Python scripting to remove manual, repetitive operational work
 
 ---
 
@@ -23,7 +25,7 @@ Cloud and DevOps Engineer with hands-on experience designing and deploying produ
 
 ### [3-tier-app](https://github.com/mr-baviskar/3-tier-app) | AWS Three-Tier Web Application Infrastructure
 
-Production-grade AWS three-tier architecture provisioned with 11 reusable Terraform modules.
+Production-style AWS three-tier architecture provisioned with 11 reusable Terraform modules.
 
 - Fully segmented VPC with public, private-application, and isolated private-data subnets across 3 Availability Zones
 - Internet-facing Application Load Balancer with HTTPS termination
@@ -92,8 +94,22 @@ Self-service platform for requesting and managing cloud resources through a unif
 | **Containers and Orchestration** | Docker, Kubernetes, Minikube, k3s, Docker Compose, Amazon ECR |
 | **CI/CD and Automation** | GitHub Actions, AWS CodePipeline, Checkov |
 | **Monitoring and Observability** | Prometheus, Grafana, Alertmanager, CloudWatch Dashboards and Alarms |
-| **Languages and Scripting** | Python, Bash, JavaScript (Node.js, React), HCL |
+| **Languages and Scripting** | Python, Bash, JavaScript, TypeScript, Node.js, React, HCL |
 | **Operating Systems and Tools** | Linux (Ubuntu, Amazon Linux), Nginx, Git |
+
+---
+
+## Education
+
+**Bachelor of Computer Applications (BCA)**
+Kavayitri Bahinabai Chaudhari North Maharashtra University, Jalgaon | 2023 - 2026
+
+---
+
+## Training and Certifications
+
+- AWS Cloud Practitioner Essentials | Amazon Web Services
+- AWS Knowledge: Compute | Amazon Web Services (Training Badge)
 
 ---
 
@@ -105,4 +121,4 @@ Self-service platform for requesting and managing cloud resources through a unif
 - **Medium:** [medium.com/@baviskar-yash](https://medium.com/@baviskar-yash)
 - **Email:** [yashbaviskar0215@gmail.com](mailto:yashbaviskar0215@gmail.com)
 
-I am open to Cloud Engineer, DevOps Engineer, and Site Reliability Engineer opportunities. Feel free to reach out through LinkedIn or email.
+I am actively looking for entry-level DevOps Engineer, Cloud Engineer, and Site Reliability Engineer roles, and I am always happy to connect with engineers working on automation, cloud infrastructure, and deployment practices.
