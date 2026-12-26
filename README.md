@@ -1,6 +1,6 @@
 # Yash Baviskar
 
-**Cloud & DevOps Engineer | AWS · Terraform · Docker · Kubernetes · CI/CD**
+**DevOps Engineer | AWS · Terraform · Docker · Kubernetes · CI/CD**
 
 I work with AWS infrastructure as code, containerised applications and automated delivery pipelines. I am seeking an entry-level DevOps or Cloud Engineering role.
 
