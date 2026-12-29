@@ -97,14 +97,3 @@
 | Languages & Scripting | Bash, Shell, Python, JavaScript, TypeScript |
 
 ---
-
-## GitHub Activity
-
-<p align="center">
-  <img width="100%" alt="Profile summary" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mr-baviskar&theme=tokyonight">
-</p>
-
-<p align="center">
-  <img width="49%" alt="Most used languages" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mr-baviskar&theme=tokyonight">
-  <img width="49%" alt="GitHub streak" src="https://streak-stats.demolab.com?user=mr-baviskar&theme=tokyonight&hide_border=true">
-</p>
