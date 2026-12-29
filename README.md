@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://mr-baviskar.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"></a>
+  <a href="https://mr-baviskar.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge"></a>
   <a href="https://www.linkedin.com/in/baviskar-yash"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <a href="https://dev.to/baviskar-yash"><img alt="DEV Community" src="https://img.shields.io/badge/DEV-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white"></a>
   <a href="https://x.com/yashbaviskar215"><img alt="X" src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"></a>
@@ -22,20 +22,6 @@
 <p align="center">
   <img alt="Jalgaon, Maharashtra, India" src="https://img.shields.io/badge/Jalgaon,_Maharashtra,_India-4285F4?style=for-the-badge&logo=googlemaps&logoColor=white">
 </p>
-
----
-
-## Experience
-
-**DevOps Intern — [IT DigiTech Solutions](https://itdigitechsolutions.com/)**
-`Jul 2026 – Dec 2026` · `Jalgaon, Maharashtra`
-
-- Operate AWS EC2 instances and monitor health using Amazon CloudWatch metrics and alarms
-- Troubleshoot Linux servers through log analysis, CPU/memory/disk monitoring and service restarts
-- Support AWS IAM users, roles and policies, and investigate network and firewall connectivity
-- Debug Docker containers and automate routine server tasks with Bash
-
-`AWS` `Linux` `Docker` `Terraform` `CloudWatch` `Bash`
 
 ---
 
@@ -52,7 +38,7 @@
 <li>Trivy / Checkov / TFLint scans + React read-only operations console</li>
 </ul>
 <p><code>Terraform</code> <code>AWS</code> <code>Node.js</code> <code>React</code></p>
-<a href="https://tierqo.vercel.app"><img alt="Live Demo" src="https://img.shields.io/badge/Live_Demo-000000?style=flat-square&logo=vercel&logoColor=white"></a>
+<a href="https://tierqo.vercel.app"><img alt="Live Demo" src="https://img.shields.io/badge/Live_Demo-000000?style=flat-square"></a>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/mr-baviskar/cloud-monitoring">Sentinel — Production URL Monitor</a></h3>
@@ -63,7 +49,7 @@
 <li>Multi-stage Docker build with a non-root runtime and GitHub Actions CI</li>
 </ul>
 <p><code>Next.js</code> <code>TypeScript</code> <code>Tailwind CSS</code></p>
-<a href="https://clouviq.vercel.app"><img alt="Live Demo" src="https://img.shields.io/badge/Live_Demo-000000?style=flat-square&logo=vercel&logoColor=white"></a>
+<a href="https://clouviq.vercel.app"><img alt="Live Demo" src="https://img.shields.io/badge/Live_Demo-000000?style=flat-square"></a>
 </td>
 </tr>
 <tr>
@@ -76,7 +62,7 @@
 <li>Reference Terraform and Kubernetes deployment configurations</li>
 </ul>
 <p><code>Python</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>React</code></p>
-<a href="https://aravantacos.vercel.app"><img alt="Live Demo" src="https://img.shields.io/badge/Live_Demo-000000?style=flat-square&logo=vercel&logoColor=white"></a>
+<a href="https://aravantacos.vercel.app"><img alt="Live Demo" src="https://img.shields.io/badge/Live_Demo-000000?style=flat-square"></a>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/mr-baviskar/cicd-pipeline">Production-Ready DevSecOps Platform</a></h3>
@@ -87,7 +73,7 @@
 <li>Prometheus / Grafana / Loki / Jaeger observability + Argo CD GitOps (Helm, Kustomize)</li>
 </ul>
 <p><code>GitHub Actions</code> <code>Docker</code> <code>AWS</code> <code>Kubernetes</code></p>
-<a href="https://cicdflow.vercel.app"><img alt="Live Demo" src="https://img.shields.io/badge/Live_Demo-000000?style=flat-square&logo=vercel&logoColor=white"></a>
+<a href="https://cicdflow.vercel.app"><img alt="Live Demo" src="https://img.shields.io/badge/Live_Demo-000000?style=flat-square"></a>
 </td>
 </tr>
 </table>
@@ -122,11 +108,3 @@
   <img width="49%" alt="Most used languages" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mr-baviskar&theme=tokyonight">
   <img width="49%" alt="GitHub streak" src="https://streak-stats.demolab.com?user=mr-baviskar&theme=tokyonight&hide_border=true">
 </p>
-
----
-
-## Education & Training
-
-- **Bachelor of Computer Applications**, KCES's Institute of Management & Research, Jalgaon (2023 – 2026)
-- **12th — Science**, Adv. S. A. Baheti College, Jalgaon (2022 – 2023)
-- AWS Cloud Practitioner Essentials (training) · AWS Knowledge: Compute badge
