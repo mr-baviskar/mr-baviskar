@@ -35,7 +35,7 @@ Production-oriented three-tier AWS architecture provisioned with modular Terrafo
 
 `Terraform` `AWS` `Node.js` `React` · [Live Demo](https://tierqo.vercel.app)
 
-### [Sentinel — Production URL Monitor](https://github.com/mr-baviskar/cloud-monitoring)
+### [Sentinel - Production URL Monitor](https://github.com/mr-baviskar/cloud-monitoring)
 Browser-based uptime and latency monitor for production endpoints.
 
 - Scheduled SSRF-safe probing with Operational/Degraded/Down states, uptime and p50/p95 latency
