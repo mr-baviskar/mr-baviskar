@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://mr-baviskar.vercel.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge"></a>
+  <a href="https://yashbaviskar.me/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge"></a>
   <a href="https://www.linkedin.com/in/baviskar-yash"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <a href="https://dev.to/baviskar-yash"><img alt="DEV Community" src="https://img.shields.io/badge/DEV-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white"></a>
   <a href="https://x.com/yashbaviskar215"><img alt="X" src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"></a>
